@@ -1,23 +1,29 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/payloadbay/brand/master/dist/logo/payloadbay-logo-dark-rounded.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/payloadbay/brand/master/dist/logo/payloadbay-logo-light-rounded.svg">
-    <img src="https://raw.githubusercontent.com/payloadbay/brand/master/dist/logo/payloadbay-logo-light-rounded.svg" alt="Payload Bay" width="640">
-  </picture>
+  <a href="https://payloadbay.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/payloadbay/brand/master/dist/logo/payloadbay-logo-dark-transparent.svg">
+      <img src="https://raw.githubusercontent.com/payloadbay/brand/master/dist/logo/payloadbay-logo-transparent.svg" alt="Payload Bay" width="420">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
-  <strong>A safe landing place for every event.</strong>
-  <br>
-  Receive instantly. Deliver reliably.
+  <strong>Install Payload Bay tools with Homebrew</strong>
 </p>
 
 <p align="center">
-  <a href="https://payloadbay.dev">Website</a>
-  ·
-  <a href="https://github.com/orgs/payloadbay/discussions">Discussions</a>
-  ·
-  <a href="https://github.com/payloadbay">GitHub organization</a>
+  <a href="https://github.com/payloadbay/crane/releases"><img src="https://img.shields.io/github/v/release/payloadbay/crane?style=flat-square&label=crane&labelColor=09182B&color=156FDE" alt="Latest Crane release"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-BSD--2--Clause-156FDE?style=flat-square&labelColor=09182B" alt="License: BSD 2-Clause"></a>
+</p>
+
+<p align="center">
+  <a href="https://payloadbay.dev"><strong>Website</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/payloadbay/crane"><strong>Crane</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://docs.payloadbay.dev"><strong>Documentation</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/orgs/payloadbay/discussions"><strong>Discussions</strong></a>
 </p>
 
 # Payload Bay Homebrew tap
@@ -39,6 +45,10 @@ Google's go-containerregistry also ships a formula called `crane`. Both install 
 Nobody edits `Formula/crane.rb` by hand. When a Crane release is published, its release workflow verifies the release's `SHA256SUMS` against the build provenance attestation, runs [`scripts/render-crane.sh`](scripts/render-crane.sh) with it and pushes the new formula here with a deploy key. The formula follows the newest stable release; until the first stable release it follows the newest prerelease.
 
 Every checksum in the formula comes from the release itself, and the formula installs the same binary that the release attaches.
+
+## Contributing
+
+Read the [contribution guidelines](https://github.com/payloadbay/.github/blob/master/CONTRIBUTING.md) before you start something larger, and [report security problems privately](https://github.com/payloadbay/.github/security/policy).
 
 ## License
 
