@@ -24,6 +24,8 @@
   <a href="https://docs.payloadbay.dev"><strong>Documentation</strong></a>
   &nbsp;·&nbsp;
   <a href="https://github.com/orgs/payloadbay/discussions"><strong>Discussions</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://donate.payloadbay.dev"><strong>Donate</strong></a>
 </p>
 
 # Payload Bay Homebrew tap
