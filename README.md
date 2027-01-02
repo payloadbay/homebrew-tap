@@ -30,6 +30,8 @@
 
 # Payload Bay Homebrew tap
 
+[Payload Bay](https://github.com/payloadbay/payloadbay) is an open-source webhook gateway: it receives webhooks, stores them and delivers them to your app, even if the app is offline or has no public address.
+
 Homebrew formulae for Payload Bay tools on macOS and Linux.
 
 ```sh
